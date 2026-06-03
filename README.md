@@ -1,6 +1,3 @@
-# tosca-automation-playground
-Learning and exploring Tricentis TOSCA — test cases, modules, and comparison with code-based frameworks
-
 # TOSCA Automation Playground
 
 Exploration de Tricentis TOSCA dans le cadre d'une montée en compétence 
